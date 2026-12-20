@@ -12,7 +12,7 @@ es el método, no el look.
 | [`guia/`](guia/) | Las reglas, por tema. **Es lo principal.** |
 | [`ejemplo-bullhot/`](ejemplo-bullhot/README.md) | Un menú digital que salió muy bien, desarmado pantalla por pantalla: qué hace cada parte y por qué. Incluye su código, sin paleta, sin fuentes y sin datos del cliente. |
 | [`plantillas/`](plantillas/README.md) | Cuatro plantillas (pastelería, café, barbería, florería): su concepto, sus momentos firma, las auditorías de lo genérico y los componentes clave. La de pastelería (Pizca & Confeti) es la que mejor salió. |
-| [`PROMPT.md`](PROMPT.md) | El texto para arrancar un proyecto nuevo con esta guía. |
+| [`PROMPT.md`](PROMPT.md) | El prompt listo para pasarle a la IA, con links directos a cada archivo. |
 
 ## Orden de lectura
 
